@@ -1,0 +1,26 @@
+@media (max-width: 700px) {
+
+  .tree-container {
+    left: 50%;
+    top: 65%;
+    width: 72vw;
+  }
+
+  .dedication-text {
+    top: 6%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 92vw;
+    font-size: 1.05rem;
+  }
+
+  .signature {
+    font-size: 1.3rem;
+    text-align: center;
+  }
+
+  .countdown {
+    font-size: 1.1rem;
+    bottom: 2%;
+  }
+}

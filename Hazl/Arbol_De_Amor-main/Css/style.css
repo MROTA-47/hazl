@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: radial-gradient(circle at top, #ffe6f0, #ffd1e3, #ffc0da);
+}
+
+/* Árbol */
+.tree-container {
+  position: absolute;
+  top: 50%;
+  left: 70%;
+  transform: translate(-50%, -50%);
+  width: 60vw;
+  max-width: 420px;
+  aspect-ratio: 1 / 1;
+  z-index: 2;
+}
+
+.tree-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  animation: floatImage 6s ease-in-out infinite, softPulse 3s ease-in-out infinite;
+  filter: drop-shadow(0 0 18px rgba(255, 77, 141, 0.35));
+}
+
+/* Texto */
+.dedication-text {
+  position: absolute;
+  top: 50%;
+  left: 3%;
+  transform: translateY(-50%);
+  max-width: 600px;
+  font-size: 1.5rem;
+  font-family: 'Courier New', monospace;
+  color: #8a1c4a;
+  white-space: pre-line;
+  opacity: 0;
+  padding: 1.2em;
+  background: linear-gradient(135deg, #fff0f7, #ffd6e8);
+  border-radius: 1.2em;
+  box-shadow: 0 10px 30px #ff7eb380;
+  z-index: 3;
+}
+
+.dedication-text.typing {
+  opacity: 1;
+}
+
+/* Firma */
+.signature {
+  margin-top: 1.5em;
+  font-size: 2.2rem;
+  color: #ff4d8d;
+  opacity: 0;
+  transition: opacity 0.7s;
+}
+
+.signature.visible {
+  opacity: 1;
+}
+
+/* Contador */
+.countdown {
+  position: fixed;
+  bottom: 3%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.6rem;
+  background: #ffe6f0;
+  padding: 0.6em 1.4em;
+  border-radius: 2em;
+  opacity: 0;
+  transition: opacity 0.8s;
+}
+
+.countdown.visible {
+  opacity: 1;
+}
+
+/* Animaciones */
+@keyframes floatImage {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes softPulse {
+  0% { box-shadow: 0 0 0 rgba(255,77,141,0); }
+  50% { box-shadow: 0 0 30px rgba(255,77,141,0.35); }
+  100% { box-shadow: 0 0 0 rgba(255,77,141,0); }
+}
